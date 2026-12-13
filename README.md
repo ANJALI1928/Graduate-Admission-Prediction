@@ -1,6 +1,8 @@
-# Graduate admission score prediction
+# Graduate Admission Score Prediction
 
 An exploration of the relationship between academic indicators and the admission-chance score in Mohan S Acharya's [Graduate Admissions dataset](https://www.kaggle.com/datasets/mohansacharya/graduate-admissions).
+
+**Contents:** [Modelling approach](#modelling-approach) · [Held-out results](#held-out-results) · [Run](#run)
 
 ## Modelling approach
 
